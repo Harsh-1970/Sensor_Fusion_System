@@ -1,0 +1,118 @@
+# ============================================
+# COMPLETE PRODUCTION REQUIREMENTS
+# Sensor Fusion System - Backend
+# All essential packages for production
+# ============================================
+
+# --------------------------------------------
+# Core Web Framework & Server
+# --------------------------------------------
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+gunicorn==21.2.0
+python-multipart==0.0.6
+httpx==0.25.1
+
+# --------------------------------------------
+# Database - PostgreSQL
+# --------------------------------------------
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.12.1
+asyncpg==0.29.0
+
+# --------------------------------------------
+# Computer Vision & Video Processing
+# --------------------------------------------
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+ultralytics==8.0.120
+pillow==10.1.0
+moviepy==1.0.3
+imageio==2.31.1
+imageio-ffmpeg==0.4.8
+
+# --------------------------------------------
+# Audio Processing
+# --------------------------------------------
+librosa==0.10.1
+pyaudio==0.2.11
+sounddevice==0.4.6
+pydub==0.25.1
+audioread==3.0.0
+
+# --------------------------------------------
+# Scientific Computing & Machine Learning
+# --------------------------------------------
+numpy==1.24.3
+scipy==1.10.1
+pandas==2.0.3
+scikit-learn==1.3.0
+filterpy==1.4.5
+joblib==1.3.2
+
+# --------------------------------------------
+# Data Validation & Serialization
+# --------------------------------------------
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+pyyaml==6.0.1
+ujson==5.8.0
+
+# --------------------------------------------
+# Async & Concurrency
+# --------------------------------------------
+aiofiles==23.2.1
+websockets==12.0
+python-socketio==5.9.0
+python-engineio==4.6.0
+asyncio==3.4.3
+
+# --------------------------------------------
+# Alerts & Notifications
+# --------------------------------------------
+requests==2.31.0
+aiohttp==3.9.1
+twilio==8.5.0
+sendgrid==6.10.0
+python-telegram-bot==20.6
+
+# --------------------------------------------
+# Security
+# --------------------------------------------
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+cryptography==41.0.7
+email-validator==2.1.0
+python-multipart==0.0.6
+bcrypt==4.1.2
+
+# --------------------------------------------
+# Caching & Performance
+# --------------------------------------------
+redis==5.0.1
+hiredis==2.3.2
+rq==1.15.1
+
+# --------------------------------------------
+# File Storage (Cloud Storage Support)
+# --------------------------------------------
+boto3==1.34.0
+google-cloud-storage==2.13.0
+azure-storage-blob==12.19.0
+
+# --------------------------------------------
+# Monitoring & Error Tracking
+# --------------------------------------------
+sentry-sdk==1.38.0
+prometheus-client==0.19.0
+python-json-logger==2.0.7
+
+# --------------------------------------------
+# Utilities
+# --------------------------------------------
+python-dateutil==2.8.2
+pytz==2023.3
+tqdm==4.65.0
+typing-extensions==4.8.0
